@@ -1,0 +1,98 @@
+{
+  "seed": 42,
+  "test_size": 0.25,
+  "cv_folds": 5,
+  "selection_criterion": "maximum mean train-CV ROC-AUC",
+  "rows": 1000,
+  "features": 20,
+  "missing_values": 0,
+  "train_class_counts": {
+    "1": 525,
+    "0": 225
+  },
+  "test_class_counts": {
+    "1": 175,
+    "0": 75
+  },
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1"
+  },
+  "experiments_train_cv": [
+    {
+      "model_name": "Random Forest (leaf=1)",
+      "roc_auc": 0.7726772486772486,
+      "roc_auc_std": 0.023063481746090148,
+      "accuracy": 0.7413333333333332,
+      "accuracy_std": 0.019955506062794365,
+      "precision": 0.7710794431397342,
+      "precision_std": 0.01331841766615371,
+      "recall": 0.8971428571428571,
+      "recall_std": 0.027864264453957725,
+      "f1": 0.8290968026193113,
+      "f1_std": 0.014582764883360385
+    },
+    {
+      "model_name": "Random Forest (leaf=4)",
+      "roc_auc": 0.7743492063492063,
+      "roc_auc_std": 0.016099909225505322,
+      "accuracy": 0.7426666666666666,
+      "accuracy_std": 0.012364824660660939,
+      "precision": 0.7605715088038858,
+      "precision_std": 0.01316817767718426,
+      "recall": 0.9238095238095237,
+      "recall_std": 0.019047619047619025,
+      "f1": 0.8340482956608326,
+      "f1_std": 0.00741836907497911
+    },
+    {
+      "model_name": "Extra Trees (leaf=2)",
+      "roc_auc": 0.7781164021164021,
+      "roc_auc_std": 0.013045417494717798,
+      "accuracy": 0.756,
+      "accuracy_std": 0.010832051206181298,
+      "precision": 0.7744108670097852,
+      "precision_std": 0.013770331073861903,
+      "recall": 0.9200000000000002,
+      "recall_std": 0.009712418121129126,
+      "f1": 0.8407925093290978,
+      "f1_std": 0.004954710259902614
+    },
+    {
+      "model_name": "Gradient Boosting (depth=1)",
+      "roc_auc": 0.7551746031746033,
+      "roc_auc_std": 0.02687710700150626,
+      "accuracy": 0.7426666666666667,
+      "accuracy_std": 0.009977753031397203,
+      "precision": 0.7563924442576816,
+      "precision_std": 0.010281537355001272,
+      "recall": 0.9333333333333333,
+      "recall_std": 0.01346870059402946,
+      "f1": 0.8354745261232697,
+      "f1_std": 0.005728202731891353
+    },
+    {
+      "model_name": "Gradient Boosting (depth=2)",
+      "roc_auc": 0.7514074074074074,
+      "roc_auc_std": 0.02152854333443206,
+      "accuracy": 0.7413333333333334,
+      "accuracy_std": 0.013597385369580781,
+      "precision": 0.7730819324175797,
+      "precision_std": 0.013618940526416585,
+      "recall": 0.8933333333333333,
+      "recall_std": 0.025125535158615077,
+      "f1": 0.828544262133452,
+      "f1_std": 0.009775866674889264
+    }
+  ],
+  "selected_test_result": {
+    "model_name": "Extra Trees (leaf=2)",
+    "roc_auc": 0.8010666666666667,
+    "accuracy": 0.788,
+    "precision": 0.7904761904761904,
+    "recall": 0.9485714285714286,
+    "f1": 0.8623376623376623
+  }
+}
