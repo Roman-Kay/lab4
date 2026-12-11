@@ -52,3 +52,4 @@ HistGradientBoosting, Voting/Stacking или полносвязную `MLPClassi
 Разрешены `numpy`, `pandas`, `scikit-learn`, `scipy`, `matplotlib`, `seaborn`,
 `statsmodels` и стандартная библиотека Python. Среда проверки уже содержит эти
 пакеты; не устанавливайте их из кода.
+# lab4
